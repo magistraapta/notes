@@ -1,0 +1,7 @@
+- [ ] [[Spring Boot Oauth2 with Keycloak]]
+- [ ] [[Service Discovery Springboot]]
+- [ ] [[Protect your API from XSS]]
+- [ ] Database Replication (Master & Slave DB)
+- [ ] [[Handling Idempotency in Springboot]]
+- [ ] Event-driven architecture
+- [ ] Running microservices on K8s

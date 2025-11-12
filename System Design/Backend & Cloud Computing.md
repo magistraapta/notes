@@ -1,3 +1,5 @@
+Topics: [[System Design]]
+Date: 2025-11-12
 Scaling is about building and deploying your backend so that it can handle increased traffic and data 📈. There are two primary approaches: **vertical scaling** and **horizontal scaling**. Cloud platforms like AWS, Google Cloud, and Azure make both types of scaling more accessible through managed services.
 
 ---
@@ -5,24 +7,21 @@ Scaling is about building and deploying your backend so that it can handle incre
 ### What is Scaling?
 
 - **Vertical Scaling (Scaling Up)**: This involves adding more power (CPU, RAM, storage) to a single server. It's like upgrading a single computer to a more powerful model. It's often the first step for a growing application but has physical limits.
-    
+
 - **Horizontal Scaling (Scaling Out)**: This involves adding more servers to distribute the load. It's like adding more computers to a network, with a load balancer distributing incoming requests among them. This is the most common and powerful way to handle large-scale traffic on the cloud.
-    
 
 ---
 
 ### Roadmap for Learning and Deploying
-
 Here is a simple roadmap to learn about scaling and deploy your projects to the cloud.
-
 #### **Phase 1: Foundational Skills (Monolithic Application)**
 
 1. **Backend Basics**: Choose a programming language and framework (e.g., Node.js with Express, Python with Django/Flask, or Java with Spring Boot) and build a basic RESTful API.
-    
+
 2. **Databases**: Learn a relational database like PostgreSQL or MySQL. Understand how to design schemas and perform CRUD (Create, Read, Update, Delete) operations.
-    
+
 3. **Deployment**: Learn how to deploy your monolithic application to a cloud provider's virtual machine (VM) instance (e.g., AWS EC2, Google Compute Engine).
-    
+
 4. **Basic Scaling**: Manually scale your application vertically by upgrading the VM instance size to handle more users.
 
 > **Project Example**: A simple blog API with user authentication and CRUD operations for posts. Deploy it to a single cloud VM to learn the basics of deployment.
@@ -65,8 +64,8 @@ Here is a simple roadmap to learn about scaling and deploy your projects to the 
 
 > **Project Example**: An e-commerce platform with a microservices architecture.
 > 
-> - **Services**: Separate services for "user management," "product catalog," "shopping cart," and "order processing."
+>  **Services**: Separate services for "user management," "product catalog," "shopping cart," and "order processing."
 >    
-> - **Message Queues**: Use a message queue to handle order processing asynchronously. When a user places an order, a message is sent to the queue, and a separate worker service processes it in the background, keeping the main API responsive.
+>  **Message Queues**: Use a message queue to handle order processing asynchronously. When a user places an order, a message is sent to the queue, and a separate worker service processes it in the background, keeping the main API responsive.
 >    
-> - **Database Sharding**: As the product catalog grows, learn about database sharding to distribute product data across multiple database instances to handle a high volume of read/write operations.
+>  **Database Sharding**: As the product catalog grows, learn about database sharding to distribute product data across multiple database instances to handle a high volume of read/write operations.

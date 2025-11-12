@@ -4,41 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "f84d8e6df7897ee3",
+        "id": "8189ee0a7e68d10e",
         "type": "tabs",
         "children": [
           {
-            "id": "b8f3eba3d35ca4d2",
+            "id": "f6fb1a78da91e41a",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "Leetcode Problem List.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
+                "aFile": ".obsidian/plugins/dataview/styles.css",
+                "bFile": ".obsidian/plugins/dataview/styles.css",
+                "aRef": ""
               },
-              "icon": "lucide-file",
-              "title": "Leetcode Problem List"
-            }
-          },
-          {
-            "id": "7241adafad0e943b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ongoing project/Monitoring Backend Application.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Monitoring Backend Application"
+              "icon": "diff",
+              "title": "Diff: styles.css"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -157,13 +140,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "ongoing project/Auth with Redis.md",
+                "file": "system desgin/Backend & Cloud Computing.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Auth with Redis"
+              "title": "Outline of Backend & Cloud Computing"
             }
           },
           {
@@ -193,59 +176,56 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "templater-obsidian:Templater": false,
-      "mermaid-tools:Open Mermaid Toolbar": false,
-      "tldraw:Create new tldrawing": false,
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7ff4b23f8ba6e1be",
+  "active": "f6fb1a78da91e41a",
   "lastOpenFiles": [
-    "Backend & Cloud Computing.md",
-    "system desgin/Backend & Cloud Computing.md",
+    "media/images/Screenshot 2025-11-02 at 19.53.48.png",
+    "Spring Boot/paper/Security in Microservices Architectures.pdf",
+    "media/images/Security in Microservices Architectures.pdf",
+    "media/images/Screenshot 2025-09-27 at 14.33.16.png",
+    "media/images/Screenshot 2025-09-27 at 14.40.00.png",
+    "media/images/Screenshot 2025-09-27 at 14.24.50.png",
+    "media/images/Screenshot 2025-09-26 at 18.48.01.png",
+    "media/images/Screenshot 2025-09-25 at 13.26.42.png",
+    "media/images/Screenshot 2025-08-30 at 18.11.16.png",
+    "media/images/Screenshot 2025-08-25 at 12.29.49.png",
+    "Spring Boot/Load Testing and Monitoring..md",
+    "Templates/Notes template.md",
+    "Reliability.md",
+    "Leetcode/Leetcode Problem List.md",
+    "Templates/Leetcode Templete.md",
+    "Two Pointer.md",
+    "Leetcode/1. Two Sum.md",
+    "Things I need to learn.md",
+    "Leetcode/Dynamic Programming.md",
+    "System Design/This is how I would design Go-Jek.md",
+    "System Design/System Design.md",
+    "System Design/Backend & Cloud Computing.md",
     "System Design",
-    "untitled folder",
-    "ongoing project/Monitoring Backend Application.md",
-    "Finished Project/Spring Microservice Service Discovery.md",
-    "Finished Project/SQL Query is Expensive, Redis is All You Need..md",
-    "Finished Project/Role-Based Access Control for Authentication in Go.md",
-    "Finished Project/Backend for Frontend.md",
-    "Finished Project/Create Payment Flow with Stripe.md",
-    "Unfinished Project/Finance Tracker Web.md",
-    "Monitoring you app..md",
+    "Templates",
+    "Protect your API from XSS.md",
+    "Networking in AWS.md",
+    "Message Queue.md",
+    "Spring Boot/Hexagonal Architecture.md",
+    "Spring Boot/Handling Idempotency in Springboot.md",
+    "Spring Boot/Spring Boot Oauth2 with Keycloak.md",
+    "Design Fitness App.md",
+    "Spring Boot/Springboot Project List.md",
+    "Untitled.base",
+    "Spring Boot/Service Discovery Springboot.md",
+    "Programming/DSA/Backtracking.md",
+    "Programming/DSA/Array.md",
+    "Programming/Factory Method.md",
+    "Programming/Design Patterns",
+    "Programming/Design Patterns/Factory Method.md",
+    "Programming",
+    "Spring Boot/paper",
+    "Spring Boot",
+    "Leetcode",
     "4 - Archives/images/Screenshot 2025-08-24 at 12.01.04.png",
     "4 - Archives/images/Screenshot 2025-08-24 at 11.54.35.png",
-    "4 - Archives/images",
-    "4 - Archives",
-    "Leetcode Problem List.md",
-    "system desgin/This is how I would design... Go-Jek.md",
-    "Design Fitness App.md",
-    "ongoing project/Auth with Redis.md",
-    "Untitled.base",
-    "ongoing project",
-    "System Design 101 Design URL Shortener.md",
-    "Observability in Microservice Architecture.md",
-    "Hexagonal Architecture.md",
-    "Update Password Spring Boot.md",
-    "Boatly.md",
-    "4 - Archives/images/Boatly.png",
-    "Implement message queue using rabbitMQ.md",
-    "Layered Architecture in Golang.md",
-    "Microservices with Spring Boot..md",
-    "Load Balancer.md",
-    "LeetCode path.md",
-    "Leetcode Cheatsheet.md",
-    "Learn Java.md",
-    "4 - Archives/images/Screenshot 2025-07-12 at 19.51.38.png",
-    "4 - Archives/images/Screenshot 2025-07-12 at 19.44.44.png",
-    "4 - Archives/images/Screenshot 2025-06-27 at 14.47.27.png",
-    "4 - Archives/images/Screenshot 2025-06-27 at 14.34.37.png",
-    "4 - Archives/images/Screenshot 2025-06-24 at 13.27.20.png",
-    "4 - Archives/images/Pasted image 20250621134203.png",
-    "4 - Archives/images/Screenshot 2025-06-21 at 12.52.22.png",
-    "system desgin",
-    "draw",
-    "Finished Project",
-    "Unfinished Project",
     "Untitled.canvas"
   ]
 }

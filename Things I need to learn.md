@@ -1,0 +1,7 @@
+- [ ] Hexagonal Architecture
+- [ ] System Design
+	- [ ] Caching
+	- [ ] Networking
+	- [ ] Queue
+	- [ ] Database
+- [ ] Authentication & Authorization

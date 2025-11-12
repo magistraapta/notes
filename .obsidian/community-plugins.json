@@ -2,5 +2,7 @@
   "obsidian-annotator",
   "obsidian-git",
   "obsidian-orthography",
-  "templater-obsidian"
+  "templater-obsidian",
+  "heatmap-calendar",
+  "dataview"
 ]
